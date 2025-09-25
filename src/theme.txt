@@ -1,0 +1,63 @@
+# GRUB2 gfxmenu theme for F_Qilin.
+
+# Global Property
+title-text: " "
+title-color: "#C7CBFF"
+
+desktop-image: "background.jpg"
+desktop-color: "#333245"
+desktop-image-scale-method: "fitheight"
+desktop-image-h-align: "left"
+
+terminal-font: "Fusion Pixel 12px M zh_hans Regular 24"
+terminal-box: "terminal_box_*.png"
+terminal-left: "40%"
+terminal-width: "53%"
+terminal-top: "10%"
+terminal-height: "80%"
+#terminal-border: "0"
+
+# Boot Menu
++ boot_menu {
+  left = 40%
+  width = 53%
+  top = 10%
+  height = 80%
+
+  menu_pixmap_style = "menu_*.png"
+
+  item_font = "Fusion Pixel 12px M zh_hans Regular 24"
+  item_color = "#55576F"
+  item_pixmap_style = "item_*.png"
+  item_height = 28
+  item_spacing = 28
+  item_padding = 8
+
+  selected_item_color= "#C7CBFF"
+  selected_item_pixmap_style = "select_*.png"
+
+  #item_icon_space = 0
+
+  scrollbar = true
+  scrollbar_width = 8
+  scrollbar_thumb = "slider_*.png"
+}
+
+# Countdown Message
++ progress_bar {
+  id = "__timeout__"
+
+  top = 40%
+  left  = 7%
+  height = 36
+  width = 28%
+
+  show_text = true
+  text = "@TIMEOUT_NOTIFICATION_SHORT@"
+  font = "Fusion Pixel 12px M zh_hans Regular 24"
+  text_color = "#C7CBFF"
+
+  border_color = "#C7CBFF"
+  bg_color = "#333245"
+  fg_color = "#55576F"
+}
