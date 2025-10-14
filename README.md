@@ -20,6 +20,30 @@
 
 ### NixOS
 
+#### 常规方式
+
+仓库的`src`目录本身就是个完整主题。因此，只需要在下载仓库后指定文件夹即可：
+
+```nix
+{ ... }:
+
+let
+  grubThemeRepo = builtins.fetchGit {
+    url = "https://github.com/FZQ0003/grub-theme-cyankylin.git";
+    ref = "master";
+    rev = "d5d2198a020a37f92c15e284c933250c3678ec79";
+  };
+in {
+  imports = [ ];
+
+  boot.loader.grub.enable = true;
+  boot.loader.grub.theme = "${grubThemeRepo}/src";
+  # Add other grub config here...
+}
+```
+
+#### Flakes
+
 我还没写`flake.nix`，待补
 
 ### Ventoy
